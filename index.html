@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>헌법정신 기반 학급 인권 선언 – 뉴스 특집호</title>
+  <style>
+    /* ---------- Base ---------- */
+    :root{
+      --ink:#171717;
+      --muted:#6b7280;
+      --paper:#ffffff;
+      --tint:#f3f4f6;
+      --accent:#111827;
+      --rule:#e5e7eb;
+      --badge:#111827;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR",
+                   "Segoe UI", Roboto, "Helvetica Neue", Arial, "Malgun Gothic", sans-serif;
+      color:var(--ink);
+      background:#f5f7fb;
+      line-height:1.65;
+    }
+    a{color:inherit}
+    .container{
+      max-width: 980px;
+      margin: 28px auto 48px;
+      padding: 0 18px;
+    }
+
+    /* ---------- Masthead ---------- */
+    .masthead{
+      background: linear-gradient(135deg,#ffffff, #f7f7fa);
+      border:1px solid var(--rule);
+      box-shadow: 0 8px 24px rgba(0,0,0,.06);
+      border-radius: 18px;
+      padding: 28px 24px;
+      position: relative;
+    }
+    .masthead .kicker{
+      letter-spacing:.18em;
+      font-weight:700;
+      color:#7c3aed;
+      font-size:.86rem;
+      text-transform:uppercase;
+    }
+    .masthead h1{
+      margin:6px 0 8px;
+      font-size: clamp(26px, 4vw, 38px);
+      line-height:1.1;
+      font-weight:800;
+      letter-spacing:-.02em;
+    }
+    .mast-meta{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      color:var(--muted);
+      font-size:.95rem;
+      flex-wrap:wrap;
+    }
+    .mast-actions{
+      margin-left:auto;
+      display:flex;
+      gap:10px;
+    }
+    .btn{
+      border:1px solid var(--rule);
+      background:var(--paper);
+      border-radius:10px;
+      padding:8px 12px;
+      font-size:.92rem;
+      cursor:pointer;
+    }
+    .btn:hover{background:#f9fafb}
+    /* ---------- Grid ---------- */
+    .grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:22px;
+      margin-top:22px;
+    }
+    @media (max-width: 920px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    /* ---------- Lead ---------- */
+    .lead{
+      background:var(--paper);
+      border:1px solid var(--rule);
+      border-radius:16px;
+      padding:18px 18px;
+      box-shadow: 0 4px 14px rgba(0,0,0,.05);
+    }
+    .lead p{margin:.4rem 0}
+    .lead .byline{
+      color:var(--muted); font-size:.9rem
+    }
+
+    /* ---------- Articles (조문 카드) ---------- */
+    .articles{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:16px;
+    }
+    @media (max-width: 720px){
+      .articles{grid-template-columns:1fr}
+    }
+    article{
+      background:var(--paper);
+      border:1px solid var(--rule);
+      border-radius:16px;
+      padding:16px 16px 14px;
+      position:relative;
+      box-shadow: 0 3px 12px rgba(0,0,0,.05);
+    }
+    .badge{
+      position:absolute;
+      top:14px; left:14px;
+      background:var(--badge);
+      color:white;
+      padding:4px 10px;
+      font-size:.82rem;
+      border-radius:999px;
+      letter-spacing:.02em;
+      font-weight:700;
+    }
+    h3{
+      margin:10px 0 8px 0;
+      padding-left:0;
+      font-size:1.05rem;
+      letter-spacing:-.01em;
+    }
+    .label{
+      font-weight:700;
+      color:#374151;
+      font-size:.93rem;
+      margin-top:.2rem;
+    }
+    .body{margin:.25rem 0 .2rem 0}
+    .hr{height:1px;background:var(--rule);margin:10px 0}
+
+    /* ---------- Sidebar ---------- */
+    .sidebar{
+      background:var(--paper);
+      border:1px solid var(--rule);
+      border-radius:16px;
+      padding:16px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.05);
+    }
+    .sidebar h4{
+      margin:0 0 10px;
+      font-size:1.02rem;
+    }
+    .keypoints{
+      list-style: "•  ";
+      padding-left: 1.1rem;
+      margin: 8px 0 0 0;
+      color:#374151;
+    }
+    .footer{
+      margin:28px auto 0;
+      color:var(--muted);
+      font-size:.9rem;
+      text-align:center;
+    }
+
+    /* ---------- Print ---------- */
+    @media print{
+      body{background:white}
+      .masthead{box-shadow:none}
+      article{break-inside:avoid}
+      .btn{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead" role="banner" aria-label="뉴스형 머리말">
+      <div class="kicker">특집 / SCHOOL NEWS</div>
+      <h1>헌법정신 기반 <span style="white-space:nowrap">학급 인권 선언</span></h1>
+      <div class="mast-meta">
+        <div id="pubdate" aria-label="게시일"></div>
+        <div class="mast-actions">
+          <button class="btn" onclick="window.print()">🖨️ 인쇄</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="본문 영역">
+      <div class="lead" aria-label="리드 기사">
+        <p class="byline">작성자: ____________  ·  학급: ____________</p>
+        <p>이 특집호는 학교생활 속에서 경험할 수 있는 인권 침해 사례를 짚어 보고,
+           헌법의 핵심 가치인 <strong>자유·평등·존엄·안전·참여</strong>의 관점에서
+           우리 학급이 지켜야 할 원칙을 <strong>‘인권 선언’</strong> 형식으로 정리한 기사입니다.</p>
+        <p style="color:#374151">각 조문 카드는 <em>“인권 침해 내용”</em>과
+           <em>“인권 선언”</em>으로 구성되어 있으며, 선언은 실천 약속으로 바로 적용할 수 있도록
+           간결한 문장으로 작성되었습니다.</p>
+      </div>
+
+      <aside class="sidebar" aria-label="가이드라인">
+        <h4>편집부 가이드</h4>
+        <ul class="keypoints">
+          <li>누구나 존중받고 안전하게 배움에 참여할 권리가 있습니다.</li>
+          <li>차별·배제·조롱은 단호히 중단하고, 공정한 절차를 지킵니다.</li>
+          <li>학생자치는 민주적 합의와 투명한 의사결정으로 운영합니다.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="articles" aria-label="조문 카드 목록">
+      <!-- 제1조 -->
+      <article>
+        <span class="badge">제1조</span>
+        <h3>존중받을 권리와 표현의 자유</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">수업 시간에 의견을 말했을 때 친구들이 무시하거나 조롱하는 경험</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 누구나 존중받으며 자유롭게 의견을 표현할 권리가 있음을 인정한다.</div>
+      </article>
+
+      <!-- 제2조 -->
+      <article>
+        <span class="badge">제2조</span>
+        <h3>참여의 평등</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">체육대회 준비 과정에서 일부 학생이 배제되어 소외감을 느낌</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 학급 활동에서 모든 학생이 차별 없이 동등하게 참여할 권리를 보장한다.</div>
+      </article>
+
+      <!-- 제3조 -->
+      <article>
+        <span class="badge">제3조</span>
+        <h3>공정한 기회</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">급식 줄에서 새치기 당해 공정하지 못하다고 느낀 경험</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 학급 생활에서 질서를 지키고 모두에게 공정한 기회를 보장한다.</div>
+      </article>
+
+      <!-- 제4조 -->
+      <article>
+        <span class="badge">제4조</span>
+        <h3>비교 대신 존중</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">시험 점수로 친구를 놀리거나 비교하는 행동</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 학업 성적이나 능력 차이와 상관없이 서로를 존중한다.</div>
+      </article>
+
+      <!-- 제5조 -->
+      <article>
+        <span class="badge">제5조</span>
+        <h3>공평한 분담</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">특정 학생에게만 과도한 잡무를 시키는 경우</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 학급 내에서 모든 일을 공평하게 분담한다.</div>
+      </article>
+
+      <!-- 제6조 -->
+      <article>
+        <span class="badge">제6조</span>
+        <h3>학습권 보호</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">수업 중 휴대폰 사용으로 수업권 침해</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 모두의 학습권을 존중하며 수업에 성실히 참여한다.</div>
+      </article>
+
+      <!-- 제7조 -->
+      <article>
+        <span class="badge">제7조</span>
+        <h3>휴식권 존중</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">쉬는 시간에 과도한 소음으로 휴식권 방해</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 서로의 휴식권을 존중하며 쾌적한 학급 환경을 만든다.</div>
+      </article>
+
+      <!-- 제8조 -->
+      <article>
+        <span class="badge">제8조</span>
+        <h3>따돌림 금지</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">반 친구를 배제하는 따돌림</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 어떠한 이유로도 차별하거나 배제하지 않고, 모두가 함께 어울릴 수 있도록 한다.</div>
+      </article>
+
+      <!-- 제9조 (수정본) -->
+      <article>
+        <span class="badge">제9조</span>
+        <h3>발언권의 보장</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">교실에서 일부 학생만 발언권을 독점하여 다른 학생들이 의견을 낼 기회를 얻지 못한 경험</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 모두의 발언권을 존중하며, 학급 활동에서 모든 학생이 자유롭게 의견을 표현할 기회를 보장한다.</div>
+      </article>
+
+      <!-- 제10조 -->
+      <article>
+        <span class="badge">제10조</span>
+        <h3>개성과 자유의 존중</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">복장, 외모에 대한 지나친 간섭과 평가</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 개인의 개성과 자유를 존중한다.</div>
+      </article>
+
+      <!-- 제11조 -->
+      <article>
+        <span class="badge">제11조</span>
+        <h3>안전한 교실</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">교실에서 안전 규칙을 지키지 않아 불안감을 느낀 경험</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 모두의 안전을 최우선으로 지키며 생활한다.</div>
+      </article>
+
+      <!-- 제12조 -->
+      <article>
+        <span class="badge">제12조</span>
+        <h3>민주적 학생자치</h3>
+        <div class="label">인권 침해 내용</div>
+        <div class="body">반장·부반장 같은 학생 자치기구가 일부만의 의견을 반영하는 경우</div>
+        <div class="hr"></div>
+        <div class="label">인권 선언</div>
+        <div class="body">우리는 민주적인 절차를 통해 학급의 모든 의견을 반영한다.</div>
+      </article>
+    </section>
+
+    <div class="footer">
+      © <span id="year"></span> Class Rights Desk · 이 페이지는 학습 용도로 제작된 뉴스 스타일 템플릿입니다.
+    </div>
+  </div>
+
+  <script>
+    // 날짜 표시
+    const d = new Date();
+    const y = d.getFullYear(), m = ('0'+(d.getMonth()+1)).slice(-2), day=('0'+d.getDate()).slice(-2);
+    document.getElementById('pubdate').textContent = `게재일 ${y}.${m}.${day}`;
+    document.getElementById('year').textContent = y;
+  </script>
+</body>
+</html>
